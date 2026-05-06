@@ -1,0 +1,165 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bearcat Bucket Crew</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f9f9f9;
+    color: #111;
+}
+
+header {
+    background: #cc0000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 5px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services {
+    background: white;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ul {
+    text-align: left;
+}
+
+.booking iframe {
+    width: 100%;
+    height: 600px;
+    border: none;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- 🔴 ADD YOUR LOGO IMAGE HERE -->
+    <!-- Replace "logo.png" with your file -->
+    <img src="logo.png" class="logo" alt="Bearcat Bucket Crew Logo">
+
+    <h1>Bearcat Bucket Crew</h1>
+    <p>Exterior Window Cleaning for Homes</p>
+
+    <a href="#booking" class="btn">Book Now</a>
+    <a href="#pay" class="btn">Pay Online</a>
+
+</header>
+
+<section class="section">
+    <h2>We Make Your Windows Shine</h2>
+    <p>Professional exterior window washing for residential homes.</p>
+</section>
+
+<section class="section services">
+    <h2>Our Services</h2>
+    <div class="card">
+        <h3>Exterior Window Washing</h3>
+        <p><strong>Residential Only</strong></p>
+        <ul>
+            <li>Streak-free results</li>
+            <li>Safe & effective cleaning</li>
+            <li>Professional & reliable</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us</h2>
+    <div class="features">
+        <div class="feature-box">✔ Fully Insured</div>
+        <div class="feature-box">✔ Reliable & On Time</div>
+        <div class="feature-box">✔ Local & Trusted</div>
+    </div>
+</section>
+
+<section id="booking" class="section booking">
+    <h2>Book Your Appointment</h2>
+
+    <!-- 🔴 REPLACE WITH YOUR CALENDLY LINK -->
+    <iframe src="https://calendly.com/YOUR-LINK-HERE"></iframe>
+</section>
+
+<section id="pay" class="section">
+    <h2>Pay Online</h2>
+    <p>Securely pay for your service online.</p>
+
+    <!-- 🔴 REPLACE WITH YOUR STRIPE OR PAYMENT LINK -->
+    <a href="https://buy.stripe.com/YOUR-LINK-HERE" class="btn">Pay Now</a>
+</section>
+
+<section class="section">
+    <h2>Contact Us</h2>
+    <p>📞 513-448-9761</p>
+    <p>Free quotes available</p>
+</section>
+
+<footer>
+    <p>Bearcat Bucket Crew © 2026</p>
+</footer>
+
+</body>
+</html>
